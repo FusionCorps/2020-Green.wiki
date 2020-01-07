@@ -1,6 +1,6 @@
 # Formatter
 
-All code is formatted with [black](https://pypi.org/project/black/), an _opinionated _formatter that makes for highly standardized, easily-readable code.
+All code is formatted with [black](https://pypi.org/project/black/), an _opinionated_ formatter that makes for highly standardized, easily-readable code.
 
 # Documentation Strings
 
